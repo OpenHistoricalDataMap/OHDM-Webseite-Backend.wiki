@@ -1,0 +1,26 @@
+# OHDM Website 
+This is the official website for the OpenHistoricalDataMap project. <br> 
+In case you haven't - please read our [README](https://github.com/OpenHistoricalDataMap/OHDM-Webseite-Backend/blob/master/README.md) first to get a brief idea, what this website is about. <br><br>
+In this little Wiki you are going to get a step-by-step manual on how to deploy this project.
+
+## 1. Install and configure your own Tomcat Server
+**Disclaimer:** The following guide is for installing and configuring a tomcat server on a debian, which is a Linux distribution. If you wish to use a different operating system, please search for the proper installation guide.   
+<br>
+[Install and configure Tomcat on Debian](https://www.digitalocean.com/community/tutorials/how-to-install-apache-tomcat-9-on-debian-10)
+
+**Important things you should pay attention to:** <br>
+**1.** Also see step 1 of the installation guide: before installing Tomcat, please assure that you have Java(openjdk 11) installed on your system
+``` 
+ $ java -version
+```
+**2.** In step 2: please note, that hereby a user/group named **tomcat **is created 
+``` 
+$ sudo groupadd tomcat
+$ sudo useradd -s /bin/false -g tomcat -d /opt/tomcat tomcat
+```
+Ideally you should use **your username** for the debian server as your tomcat group and username to avoid trouble later on. <br>
+
+
+
+
+
