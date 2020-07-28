@@ -13,7 +13,7 @@ In this little Wiki you are going to get a step-by-step manual on how to deploy 
 ``` 
  $ java -version
 ```
-**2.** In step 2: please note, that hereby a user/group named **tomcat **is created 
+**2.** In step 2: please note, that hereby a user/group named **tomcat** is created 
 ``` 
 $ sudo groupadd tomcat
 $ sudo useradd -s /bin/false -g tomcat -d /opt/tomcat tomcat
