@@ -8,7 +8,7 @@ In this little Wiki you are going to get a step-by-step manual on how to deploy 
 <br>
 [Install and configure Tomcat on Debian](https://www.digitalocean.com/community/tutorials/how-to-install-apache-tomcat-9-on-debian-10)
 
-**Important things you should pay attention to:** <br>
+**Important things you should pay attention to:** <br><br>
 **1.** Also see step 1 of the installation guide: before installing Tomcat, please assure that you have Java(openjdk 11) installed on your system
 ``` 
  $ java -version
