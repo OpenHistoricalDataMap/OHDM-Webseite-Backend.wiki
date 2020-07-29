@@ -13,6 +13,9 @@ In this little Wiki you are going to get a step-by-step manual on how to deploy 
 ``` 
  $ java -version
 ```
+
+***
+
 **2.** In step 2: please note, that hereby a user/group named **tomcat** is created
 ``` 
 $ sudo groupadd tomcat
@@ -31,9 +34,12 @@ $ sudo chmod g+x conf
 $ sudo chown -R ohdm-user webapps/ work/ temp/ logs/
 ```
 
-**3.** In step 7 you can/should add a user in the tomcat-users.xml file, who has access to the tomcat manager app, which you can see in the image below. By default the username is "admin" and the password "password". We recommend to change the username and password to something more secure. <br>
+***
+
+
+**3.** In step 7 you can/should add a user in the tomcat-users.xml file, who has access to the tomcat manager app, which you can see in the image below. By default the username is "admin" and the password "password". We recommend to change the username and password to something more secure. <br><br>
 ![](https://github.com/OpenHistoricalDataMap/OHDM-Webseite-Backend/blob/master/tomcat.png)
-<br>
+<br><br>
 In the manager app you can also deploy the WAR-file from the Beta-Release very easily in the section, which you can find in the following image.
 <br>
 ![](https://github.com/OpenHistoricalDataMap/OHDM-Webseite-Backend/blob/master/tomcat_manager.png)
