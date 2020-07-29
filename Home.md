@@ -44,7 +44,6 @@ In the manager app you can also deploy the WAR-file from the Beta-Release very e
 <br>
 ![](https://github.com/OpenHistoricalDataMap/OHDM-Webseite-Backend/blob/master/tomcat_manager.png)
 ***
-
-
+**4.** If this case occurs that the port 8080 should already be in use, you can modify it in the **conf** folder and in the **server.xml**-file.
 
 
