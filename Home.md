@@ -21,7 +21,7 @@ $ sudo useradd -s /bin/false -g tomcat -d /opt/tomcat tomcat
 In step 4 you are adding permissions for that user(tomcat).
 Ideally you should use **your username** for the debian server as your tomcat group and username to avoid trouble later on. <br>
 If you have a different user, repeat the 4th step. <br><br>
-Example:<br>
+**Example:** <br>
 You have a user and a group named "**ohdm-user**". Then you should do the following commands:
 ```
 $ cd /opt/tomcat
