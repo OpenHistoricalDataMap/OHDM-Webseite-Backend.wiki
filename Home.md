@@ -45,5 +45,7 @@ In the manager app you can also deploy the WAR-file from the Beta-Release very e
 ![](https://github.com/OpenHistoricalDataMap/OHDM-Webseite-Backend/blob/master/tomcat_manager.png)
 ***
 **4.** If this case occurs that the port 8080 is already in use, you can modify it in the **conf** folder and in the **server.xml**-file.
+***
+If done correctly and once tomcat is successfully installed, the default tomcat website should appear in your browser. 
 
 
