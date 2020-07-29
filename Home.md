@@ -43,6 +43,12 @@ $ sudo chown -R ohdm-user webapps/ work/ temp/ logs/
 In the manager app you can also deploy the WAR-file from the Beta-Release very easily in the section, which you can find in the following image.
 <br>
 ![](https://github.com/OpenHistoricalDataMap/OHDM-Webseite-Backend/blob/master/tomcat_manager.png)
+***
+# Release Beta
+Once you have successfully installed tomcat, you can deploy the WAR-file in the manager app. <br>
+You can find the WAR-file [here](https://github.com/OpenHistoricalDataMap/OHDM-Webseite-Backend/blob/master/ohdm_war).
+<br><br>
+Have fun and much success!
 
 
 
